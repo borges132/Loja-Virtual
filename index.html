@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja Virtual - Roupas e Acessórios Premium</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <i class='bx bx-store'></i>
+                <span>Loja Virtual</span>
+            </div>
+
+            <nav class="nav" id="menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#products" class="nav-link">Produtos</a>
+                <a href="#contact" class="nav-link">Contato</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="cart-btn" id="cart-btn">
+                    <i class='bx bx-cart'></i>
+                    <span id="cart-count" class="cart-badge">0</span>
+                </button>
+                <button class="menu-toggle" id="menu-icon">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h1>Bem-vindo à Loja Virtual</h1>
+                <p>Descubra nossos produtos de alta qualidade com os melhores preços</p>
+                <a href="#products" class="btn btn-primary">Explorar Produtos</a>
+            </div>
+        </section>
+
+        <!-- Produtos Section -->
+        <section class="products" id="products">
+            <div class="section-header">
+                <h2>Nossos Produtos</h2>
+                <p>Camisas, Tênis e muito mais</p>
+            </div>
+
+            <!-- Camisas -->
+            <div class="category">
+                <h3 class="category-title">
+                    <i class='bx bx-shirt'></i> Camisas
+                </h3>
+                <div class="products-grid">
+                    <article class="card">
+                        <div class="card-image">
+                            <img src="https://acdn-us.mitiendanube.com/stores/005/275/644/products/mockup-camiseta-preta15x-67664d546d5dedfc5d17502613756345-1024-1024.webp" alt="Camisa Preta Premium">
+                            <span class="badge badge-popular">Popular</span>
+                        </div>
+                        <div class="card-content">
+                            <h3>Camisa Preta Premium</h3>
+                            <p class="price">R$ 99,90</p>
+                            <button class="btn-comprar" onclick="adicionarCarrinho(this, 'Camisa Preta Premium', 99.90)">
+                                <i class='bx bx-cart-add'></i> Comprar
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-image">
+                            <img src="https://images.tcdn.com.br/img/img_prod/497460/camiseta_lua_estrelada_2721_1_70c29cd7fbebccbce587c8a8a45d1f0e_20251104171447.jpg" alt="Camisa Lua Estrelada">
+                            <span class="badge badge-new">Novo</span>
+                        </div>
+                        <div class="card-content">
+                            <h3>Camisa Lua Estrelada</h3>
+                            <p class="price">R$ 149,90</p>
+                            <button class="btn-comprar" onclick="adicionarCarrinho(this, 'Camisa Lua Estrelada', 149.90)">
+                                <i class='bx bx-cart-add'></i> Comprar
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-image">
+                            <img src="https://cdn.awsli.com.br/400x400/505/505314/produto/96986085/camiseta-geek-cool-tees-top-gun-space-invaders-preto-24-r01i6czpqa.jpg" alt="Camisa Geek">
+                        </div>
+                        <div class="card-content">
+                            <h3>Camisa Geek Space Invaders</h3>
+                            <p class="price">R$ 79,90</p>
+                            <button class="btn-comprar" onclick="adicionarCarrinho(this, 'Camisa Geek Space Invaders', 79.90)">
+                                <i class='bx bx-cart-add'></i> Comprar
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-image">
+                            <img src="https://cdn.awsli.com.br/400x400/505/505314/produto/35733745/a874ef636a.jpg" alt="Camisa Cinza">
+                        </div>
+                        <div class="card-content">
+                            <h3>Camisa Elegante Cinza</h3>
+                            <p class="price">R$ 89,90</p>
+                            <button class="btn-comprar" onclick="adicionarCarrinho(this, 'Camisa Elegante Cinza', 89.90)">
+                                <i class='bx bx-cart-add'></i> Comprar
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=400&h=400&fit=crop" alt="Camisa Casual Branca">
+                        </div>
+                        <div class="card-content">
+                            <h3>Camisa Casual Slim</h3>
+                            <p class="price">R$ 119,90</p>
+                            <button class="btn-comprar" onclick="adicionarCarrinho(this, 'Camisa Casual Slim', 119.90)">
+                                <i class='bx bx-cart-add'></i> Comprar
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=400&h=400&fit=crop" alt="Camisa Social">
+                        </div>
+                        <div class="card-content">
+                            <h3>Camisa Social Premium</h3>
+                            <p class="price">R$ 149,90</p>
+                            <button class="btn-comprar" onclick="adicionarCarrinho(this, 'Camisa Social Premium', 149.90)">
+                                <i class='bx bx-cart-add'></i> Comprar
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=400&h=400&fit=crop" alt="Camisa Xadrez">
+                        </div>
+                        <div class="card-content">
+                            <h3>Camisa Lenhador</h3>
+                            <p class="price">R$ 129,90</p>
+                            <button class="btn-comprar" onclick="adicionarCarrinho(this, 'Camisa Lenhador', 129.90)">
+                                <i class='bx bx-cart-add'></i> Comprar
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=400&h=400&fit=crop" alt="Camiseta Minimalist">
+                        </div>
+                        <div class="card-content">
+                            <h3>Camiseta Minimalist Black</h3>
+                            <p class="price">R$ 75,00</p>
+                            <button class="btn-comprar" onclick="adicionarCarrinho(this, 'Camiseta Minimalist Black', 75.00)">
+                                <i class='bx bx-cart-add'></i> Comprar
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1617137984095-74e4e5e3613f?w=400&h=400&fit=crop" alt="Camisa Veludo">
+                        </div>
+                        <div class="card-content">
+                            <h3>Camisa Veludo Premium</h3>
+                            <p class="price">R$ 159,90</p>
+                            <button class="btn-comprar" onclick="adicionarCarrinho(this, 'Camisa Veludo Premium', 159.90)">
+                                <i class='bx bx-cart-add'></i> Comprar
+                            </button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <!-- Tênis -->
+            <div class="category">
+                <h3 class="category-title">
+                    <i class='bx bx-shoe'></i> Tênis
+                </h3>
+                <div class="products-grid">
+                    <article class="card">
+                        <div class="card-image">
+                            <img src="https://d17afo29wyla0w.cloudfront.net/Custom/Content/Products/42/03/42032_tenis-casual-masculino-caven2-0-pr-16559-caven2-0-_m4_638314332195879074.webp" alt="Tênis Casual">
+                        </div>
+                        <div class="card-content">
+                            <h3>Tênis Casual Preto</h3>
+                            <p class="price">R$ 99,90</p>
+                            <button class="btn-comprar" onclick="adicionarCarrinho(this, 'Tênis Casual Preto', 99.90)">
+                                <i class='bx bx-cart-add'></i> Comprar
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-image">
+                            <img src="https://http2.mlstatic.com/D_NQ_NP_755260-MLB85463380249_052025-O-tnis-new-speed-esporte-masculino-100-original-caminhada.webp" alt="Tênis Speed">
+                        </div>
+                        <div class="card-content">
+                            <h3>Tênis New Speed Esporte</h3>
+                            <p class="price">R$ 149,90</p>
+                            <button class="btn-comprar" onclick="adicionarCarrinho(this, 'Tênis New Speed Esporte', 149.90)">
+                                <i class='bx bx-cart-add'></i> Comprar
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-image">
+                            <img src="https://oqvestir.fbitsstatic.net/img/p/tenis-masculino-air-max-excee-365-preto-186516/496178.jpg?w=1600&h=2133&v=202501231557" alt="Tênis Air Max">
+                        </div>
+                        <div class="card-content">
+                            <h3>Tênis Air Max Excee 365</h3>
+                            <p class="price">R$ 169,90</p>
+                            <button class="btn-comprar" onclick="adicionarCarrinho(this, 'Tênis Air Max Excee 365', 169.90)">
+                                <i class='bx bx-cart-add'></i> Comprar
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-image">
+                            <img src="https://cdn.dooca.store/149192/products/img-2284.jpg?v=1710786143" alt="Tênis Clássico">
+                        </div>
+                        <div class="card-content">
+                            <h3>Tênis Clássico Branco</h3>
+                            <p class="price">R$ 119,90</p>
+                            <button class="btn-comprar" onclick="adicionarCarrinho(this, 'Tênis Clássico Branco', 119.90)">
+                                <i class='bx bx-cart-add'></i> Comprar
+                            </button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Sobre Nós</h4>
+                <p>Loja Virtual oferece produtos de qualidade com os melhores preços do mercado. Confie em nossa experiência.</p>
+            </div>
+
+            <div class="footer-section">
+                <h4>Contato</h4>
+                <ul>
+                    <li><i class='bx bx-phone'></i> (11) 99999-9999</li>
+                    <li><i class='bx bx-envelope'></i> contato@lojavn.com.br</li>
+                    <li><i class='bx bx-location-plus'></i> São Paulo, SP</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Redes Sociais</h4>
+                <div class="social-links">
+                    <a href="#" title="Instagram" class="social-link"><i class='bx bxl-instagram'></i></a>
+                    <a href="#" title="Twitter" class="social-link"><i class='bx bxl-twitter'></i></a>
+                    <a href="#" title="Facebook" class="social-link"><i class='bx bxl-facebook'></i></a>
+                    <a href="#" title="WhatsApp" class="social-link"><i class='bx bxl-whatsapp'></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Loja Virtual. Todos os direitos reservados.</p>
+            <p>Desenvolvido por <strong>Matheus Borges</strong></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
